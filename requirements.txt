@@ -2,4 +2,4 @@ streamlit
 numpy
 pandas
 pillow
-tensorflow-cpu
+tensorflow-cpu==2.16.1
